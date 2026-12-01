@@ -23,7 +23,8 @@ margin-left:18px;
 }
 .logo
 {
-background-image:url("images/amazon_logo.png");
+background-image:none;
+background-color:transparent;
 background-size:cover;
 height:100%;
 width:100%;
@@ -291,7 +292,7 @@ width:140px;
 /* hero */
 .hero
 {
-background:url("images/amazon-hero.jpg");
+background:linear-gradient(120deg,#dceeff 0%,#f7f2e8 50%,#e8f4ee 100%);
 background-size:cover;
 height:240px;
 }
@@ -936,7 +937,7 @@ justify-content:space-evenly;
 }
 .amazon-logo-in-footer
 {
-background:url("images/amazon-logo-no-bg.png");
+background:none;
 background-size:100%;
 background-position:cover;
 width:120px;
@@ -1060,3 +1061,29 @@ margin-left:70px;
 
 
 
+
+
+/* Independent portfolio-demo identity */
+.logo, .amazon-logo-in-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    font-family: Arial, sans-serif;
+}
+.logo::after, .amazon-logo-in-footer::after {
+    content: "ShopSphere";
+}
+.demo-notice {
+    position: relative;
+    z-index: 2;
+    padding: 12px 18px;
+    margin-top: 60px;
+    background: #fff7df;
+    color: #40351b;
+    border-bottom: 1px solid #e8d59b;
+    font: 14px/1.5 Arial, sans-serif;
+    text-align: center;
+}
