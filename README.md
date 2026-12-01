@@ -1,41 +1,50 @@
-# Amazon Storefront Clone
+# ShopSphere — E-commerce Storefront UI
 
-A static frontend recreation of an Amazon-style e-commerce homepage, built with **HTML5 and CSS3**. The project focuses on recreating the visual structure of a large online shopping storefront, including its navigation, product discovery sections, promotional content, and footer.
+A responsive, front-end e-commerce storefront concept built with **HTML5, CSS3 and JavaScript**. The interface is inspired by familiar online shopping layouts and demonstrates navigation, product discovery sections, promotional content, horizontal product rails and a footer.
 
-> **Project type:** Frontend UI clone  
-> **Status:** Static prototype — no real shopping, authentication, payment, or backend functionality.
+> **Project type:** Front-end portfolio demo  
+> **Status:** Static website — no real accounts, checkout, orders, payments or retailer services are provided.
+
+## Live Demo
+
+**[Open ShopSphere](https://rr1gupta.github.io/Amazon-Clone/)**
+
+If the link is not live yet, enable GitHub Pages once: open **Settings → Pages → Build and deployment → Source → GitHub Actions**. The included workflow deploys the site on every push to `main`.
 
 ## Preview
 
-Open the project locally using the instructions below. The repository includes product imagery, brand-style assets, and a promotional video used by the page.
+The live page is the best preview. The repository also contains the original product and promotional media in `images/`.
 
 ## Features
 
-- Multi-section storefront layout inspired by Amazon
-- Primary navigation bar with location, account, orders, and cart areas
-- Search bar interface with a category selector
-- Product discovery cards for fashion, home, footwear, and accessories
-- Horizontal product showcase sections
-- Promotional product/video content section
-- Footer with grouped navigation links
-- Image and video assets stored in the `images/` directory
-- Hover styling for selected navigation elements
+- Multi-section storefront layout with primary and secondary navigation
+- Search field with client-side matching across visible product cards
+- Product discovery grids and horizontally scrollable product collections
+- Promotional product and video section
+- Responsive layouts for desktop, tablet and mobile screens
+- Keyboard support for search and the Back to Top control
+- Clear educational-demo notice and accessible search status feedback
 
-## Tech Stack
+## Built With
 
-- **HTML5** — page structure and content
-- **CSS3** — layout, styling, Flexbox, and hover interactions
-- **Font Awesome** — interface icons
-- **Google Fonts / external font stylesheet** — font styling (where configured)
+- HTML5
+- CSS3 (Flexbox, Grid, media queries)
+- Vanilla JavaScript
+- Font Awesome icons
+- Local image and video assets
 
 ## Project Structure
 
 ```text
 Amazon-Clone/
-├── images/          # Product images, logos, icons, and video assets
-├── index.html       # Main storefront page
-├── style.css        # Styles and layout
-└── README.md        # Project documentation
+├── .github/
+│   └── workflows/
+│       └── pages.yml       # GitHub Pages deployment
+├── images/                 # Product images, icons and demo video
+├── index.html              # Storefront markup
+├── style.css               # Styling and responsive layout
+├── script.js               # Search and small UI interactions
+└── README.md               # Project documentation
 ```
 
 ## Run Locally
@@ -44,35 +53,39 @@ Amazon-Clone/
 
    ```bash
    git clone https://github.com/RR1Gupta/Amazon-Clone.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
    cd Amazon-Clone
    ```
 
-3. Open `index.html` in a web browser.
+2. Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
-   You can also use the **Live Server** extension in Visual Studio Code for local preview.
+No build step, package installation or API key is required.
 
-## Current Scope and Limitations
+## Deployment
 
-This is a frontend-only learning project. The search field, category selector, account links, and cart are currently visual interface elements; they are not connected to an e-commerce backend. Product data, user accounts, orders, and payments are not implemented.
+This is a static website, so GitHub Pages is a suitable free hosting option.
 
-## Potential Improvements
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Push changes to `main`; the workflow in `.github/workflows/pages.yml` builds and publishes the root website.
+4. The published URL is **https://rr1gupta.github.io/Amazon-Clone/**.
 
-- Add responsive layouts for mobile, tablet, and desktop screens
-- Implement working product search and category filtering with JavaScript
-- Add interactive cart functionality
-- Improve semantic HTML, accessibility, and keyboard navigation
-- Optimize image/video assets to reduce page load size
-- Add a project screenshot or hosted live demo
+## Scope and Limitations
+
+This is a front-end learning project. Search filters the demo product cards already present on the page. Navigation links, account areas, cart, product prices and promotional content are illustrative UI only; they do not connect to a live store, inventory, user account, checkout or payment service.
 
 ## Learning Outcomes
 
-This project provided hands-on practice with structuring a multi-section webpage, styling complex layouts with CSS, organizing static assets, and recreating familiar e-commerce interface patterns.
+- Structuring a multi-section website with semantic HTML
+- Styling a complex storefront with CSS layout techniques
+- Improving mobile usability with responsive media queries
+- Adding lightweight client-side interactions with vanilla JavaScript
+- Publishing a static website using GitHub Pages
 
 ## Disclaimer
 
-This is an independent educational UI recreation and is not affiliated with, sponsored by, or endorsed by Amazon. Amazon names and related branding belong to their respective owners.
+This independent educational interface concept is not affiliated with, sponsored by, or endorsed by Amazon. Any third-party names, marks or references belong to their respective owners. The project does not process purchases or collect payment information.
+
+## Author
+
+**Riya Gupta**  
+[GitHub](https://github.com/RR1Gupta)
