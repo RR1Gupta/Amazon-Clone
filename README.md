@@ -1,97 +1,113 @@
 # ShopSphere — E-commerce Storefront UI
 
-A responsive, front-end e-commerce storefront concept built with **HTML5, CSS3 and JavaScript**. The interface is inspired by familiar online shopping layouts and demonstrates navigation, product discovery sections, promotional content, horizontal product rails and a footer.
+A responsive, front-end shopping storefront concept built with **HTML, CSS and vanilla JavaScript**. ShopSphere demonstrates a multi-section retail-style interface with product discovery areas, promotional content, navigation and a client-side product search.
 
-> **Project type:** Front-end portfolio demo  
-> **Status:** Static website — no real accounts, checkout, orders, payments or retailer services are provided.
+<p align="center">
+  <a href="https://amazon-clone-bv92.netlify.app/"><strong>View Live Demo</strong></a>
+  ·
+  <a href="https://github.com/RR1Gupta/Amazon-Clone"><strong>Source Code</strong></a>
+</p>
+
+> **Portfolio project:** This is an independent educational UI concept. It is not affiliated with or endorsed by Amazon or any other retailer. It does not provide real shopping, accounts, checkout, orders or payment processing.
 
 ## Live Demo
 
-**Live demo:** Deployment is being moved to Netlify. A verified public URL will be added here after the first successful deployment and browser safety check.
+**https://amazon-clone-bv92.netlify.app/**
 
-If the link is not live yet, enable GitHub Pages once: open **Settings → Pages → Build and deployment → Source → GitHub Actions**. The included workflow deploys the site on every push to `main`.
+The site is hosted on Netlify and connected to this GitHub repository. Commits pushed to the connected production branch can trigger a new deployment through Netlify.
+
+## Project Highlights
+
+- Multi-section e-commerce storefront layout.
+- Header with delivery label, search field and secondary navigation.
+- Product discovery grids and promotional product sections.
+- Client-side search across the demo product cards.
+- Responsive styling for desktop, tablet and mobile screens.
+- Keyboard support for search (Enter to search, Escape to clear) and Back to Top.
+- Local product images and promotional media.
+
+## Tech Stack
+
+| Technology | Use |
+|---|---|
+| HTML5 | Page structure and content |
+| CSS3 | Layout, styling, Flexbox, Grid and responsive media queries |
+| JavaScript | Client-side search and small interface interactions |
+| Font Awesome | Interface icons |
+| Netlify | Static website hosting and continuous deployment |
+| GitHub | Source control and project collaboration |
 
 ## Preview
 
-The live page is the best preview. The repository also contains the original product and promotional media in `images/`.
-
-## Features
-
-- Multi-section storefront layout with primary and secondary navigation
-- Search field with client-side matching across visible product cards
-- Product discovery grids and horizontally scrollable product collections
-- Promotional product and video section
-- Responsive layouts for desktop, tablet and mobile screens
-- Keyboard support for search and the Back to Top control
-- Clear educational-demo notice and accessible search status feedback
-
-## Built With
-
-- HTML5
-- CSS3 (Flexbox, Grid, media queries)
-- Vanilla JavaScript
-- Font Awesome icons
-- Local image and video assets
-
-## Project Structure
-
-```text
-Amazon-Clone/
-├── .github/
-│   └── workflows/
-│       └── pages.yml       # GitHub Pages deployment
-├── images/                 # Product images, icons and demo video
-├── index.html              # Storefront markup
-├── style.css               # Styling and responsive layout
-├── script.js               # Search and small UI interactions
-└── README.md               # Project documentation
-```
+Open the [live ShopSphere website](https://amazon-clone-bv92.netlify.app/) to explore the complete interface. The `images/` directory contains the local visual assets used by the storefront.
 
 ## Run Locally
+
+No framework, package installation, build command or API key is required.
 
 1. Clone the repository:
 
    ```bash
    git clone https://github.com/RR1Gupta/Amazon-Clone.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
    cd Amazon-Clone
    ```
 
-2. Open `index.html` in your browser, or use the Live Server extension in VS Code.
-
-No build step, package installation or API key is required.
+3. Open `index.html` in a browser, or open the folder in Visual Studio Code and use the Live Server extension.
 
 ## Deployment (Netlify)
 
-This is a static website. Netlify can deploy the repository directly without a framework build step.
+This is a static website. The repository includes `netlify.toml` with the publish directory set to the project root.
+
+To connect or redeploy it:
 
 1. Sign in to [Netlify](https://app.netlify.com/).
 2. Choose **Add new project → Import an existing project**.
-3. Select **GitHub**, authorize Netlify, and choose `RR1Gupta/Amazon-Clone`.
-4. Set the production branch to `main`. The included `netlify.toml` sets the publish directory to the repository root.
-5. Choose **Deploy**. Netlify will provide a unique `netlify.app` URL.
-6. Open the new URL in a fresh browser session and check it with the [Google Safe Browsing Transparency Report](https://transparencyreport.google.com/safe-browsing/search) before sharing it.
+3. Connect GitHub and select `RR1Gupta/Amazon-Clone`.
+4. Select the production branch (currently `main`).
+5. Keep the publish directory as `.` and leave the build command empty.
+6. Deploy. Netlify will provide the public `netlify.app` URL.
 
-Future pushes to `main` will trigger deployments automatically.
+The current deployment is: **https://amazon-clone-bv92.netlify.app/**
 
-**Important:** Changing hosting providers does not automatically remove a Safe Browsing warning. If Google flags the site content itself, the warning may follow it to a new domain. Review the site in Google Search Console / Safe Browsing and request a review only after resolving any identified issue.
+## Repository Structure
 
-## Scope and Limitations
+```text
+Amazon-Clone/
+├── .gitignore
+├── images/                 # Product, icon and promotional media assets
+├── index.html              # Main storefront page
+├── style.css               # Main styles and responsive rules
+├── script.js               # Search and interface interactions
+├── netlify.toml            # Netlify static-site configuration
+└── README.md               # Project documentation
+```
 
-This is a front-end learning project. Search filters the demo product cards already present on the page. Navigation links, account areas, cart, product prices and promotional content are illustrative UI only; they do not connect to a live store, inventory, user account, checkout or payment service.
+## Current Scope
 
-## Learning Outcomes
+This project focuses on front-end layout and interaction. Search filters the demo product cards already present in the page. Account, cart, product, navigation and promotional areas are illustrative interface elements; they are not connected to a backend, live inventory, user authentication, checkout or payment gateway.
 
-- Structuring a multi-section website with semantic HTML
-- Styling a complex storefront with CSS layout techniques
-- Improving mobile usability with responsive media queries
-- Adding lightweight client-side interactions with vanilla JavaScript
-- Publishing a static website using GitHub Pages
+## What I Practised
+
+- Building a multi-section website with HTML.
+- Styling complex page layouts with CSS.
+- Making layouts adapt to different screen widths.
+- Adding simple browser-side interactions with JavaScript.
+- Managing source code with Git and GitHub.
+- Deploying a static site using Netlify.
 
 ## Disclaimer
 
-This independent educational interface concept is not affiliated with, sponsored by, or endorsed by Amazon. Any third-party names, marks or references belong to their respective owners. The project does not process purchases or collect payment information.
+This is an independent student portfolio project created for learning and demonstration. It is not affiliated with, sponsored by, or endorsed by Amazon. Third-party names, logos and marks belong to their respective owners. No real transactions or collection of payment information take place.
 
 ## Author
 
-**Riya Gupta**  
-[GitHub](https://github.com/RR1Gupta)
+**Riya Gupta**
+
+- GitHub: [@RR1Gupta](https://github.com/RR1Gupta)
+- Project repository: [Amazon-Clone](https://github.com/RR1Gupta/Amazon-Clone)
+- Live demo: [ShopSphere on Netlify](https://amazon-clone-bv92.netlify.app/)
