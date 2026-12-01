@@ -7,7 +7,7 @@ A responsive, front-end e-commerce storefront concept built with **HTML5, CSS3 a
 
 ## Live Demo
 
-**[Open ShopSphere](https://rr1gupta.github.io/Amazon-Clone/)**
+**Live demo:** Deployment is being moved to Netlify. A verified public URL will be added here after the first successful deployment and browser safety check.
 
 If the link is not live yet, enable GitHub Pages once: open **Settings → Pages → Build and deployment → Source → GitHub Actions**. The included workflow deploys the site on every push to `main`.
 
@@ -60,14 +60,20 @@ Amazon-Clone/
 
 No build step, package installation or API key is required.
 
-## Deployment
+## Deployment (Netlify)
 
-This is a static website, so GitHub Pages is a suitable free hosting option.
+This is a static website. Netlify can deploy the repository directly without a framework build step.
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. Push changes to `main`; the workflow in `.github/workflows/pages.yml` builds and publishes the root website.
-4. The published URL is **https://rr1gupta.github.io/Amazon-Clone/**.
+1. Sign in to [Netlify](https://app.netlify.com/).
+2. Choose **Add new project → Import an existing project**.
+3. Select **GitHub**, authorize Netlify, and choose `RR1Gupta/Amazon-Clone`.
+4. Set the production branch to `main`. The included `netlify.toml` sets the publish directory to the repository root.
+5. Choose **Deploy**. Netlify will provide a unique `netlify.app` URL.
+6. Open the new URL in a fresh browser session and check it with the [Google Safe Browsing Transparency Report](https://transparencyreport.google.com/safe-browsing/search) before sharing it.
+
+Future pushes to `main` will trigger deployments automatically.
+
+**Important:** Changing hosting providers does not automatically remove a Safe Browsing warning. If Google flags the site content itself, the warning may follow it to a new domain. Review the site in Google Search Console / Safe Browsing and request a review only after resolving any identified issue.
 
 ## Scope and Limitations
 
